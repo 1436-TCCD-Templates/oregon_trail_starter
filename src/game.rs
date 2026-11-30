@@ -5,7 +5,7 @@
 /// Make sure to include the required files
 
 /// One full turn. Any `Err` ends the game.
-fn play_turn(state: &mut GameState) -> Result<(), GameOver> {
+fn play_turn(state: &mut GameState) -> Result<(), CauseOfDeath> {
     /// Clean up the state (set everything to 0 if negative)
     /// Apply doctors bill if needed
     /// Print the current status
